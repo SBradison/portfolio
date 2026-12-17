@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иван Миронов — Продуктовый дизайнер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-socials">
+      <a href="https://www.linkedin.com/in/ia-mironov" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+        </svg>
+      </a>
+      <a href="https://t.me/sbradison" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M11.94 0C5.35 0 0 5.35 0 11.94c0 6.6 5.35 11.94 11.94 11.94 6.6 0 11.94-5.35 11.94-11.94C23.88 5.35 18.54 0 11.94 0zm5.79 8.15l-1.94 9.16c-.15.65-.53.81-1.07.5l-2.96-2.18-1.43 1.38c-.16.16-.29.29-.6.29l.21-3.02 5.5-4.97c.24-.21-.05-.33-.37-.12l-6.8 4.28-2.93-.91c-.64-.2-.65-.64.13-.94l11.44-4.41c.53-.19.99.13.82.94z"/>
+        </svg>
+      </a>
+      <a href="mailto:mironov-i-a@yandex.ru" target="_blank" aria-label="Email">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/>
+        </svg>
+      </a>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#cases">Кейсы</a>
+      <a href="#experience">Опыт</a>
+      <a href="#skills">Навыки</a>
+      <a href="#education">Обучение</a>
+      <a href="#about">О себе</a>
+    </nav>
+    <a href="https://drive.google.com/file/d/1DewgPZnUwAMo93v23X1IHsz3SjJRoc8F/view?usp=sharing" target="_blank" class="btn btn-dark" download>Скачать резюмешку</a>
+
+    <button class="burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="badge">Продуктовый дизайнер</span>
+        <h1>Иван Миронов</h1>
+        <p class="subtitle">5 лет работы в B2B/B2C. 2 реализованных MVP. Дизайн-системы, исследования, метрики и визуал — полезный дизайн для бизнеса и команды.</p>
+        <div class="tags hero-tags">
+          <span>Продуктовый дизайн</span>
+          <span>UX-исследования</span>
+          <span>Юзабилити</span>
+          <span>SaaS</span>
+          <span>B2B</span>
+          <span>Метрики</span>
+          <span>Дизайн-системы</span>
+          <span>UI-киты</span>
+          <span>Web</span>
+          <span>Mobile</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="images/hero.png" alt="Иван Миронов">
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section id="cases" class="cases-section reveal">
+      <div class="cases-header">
+        <p class="eyebrow">Кейсы</p>
+        <h2>Избранные проекты</h2>
+      </div>
+      <div class="cases">
+        <a href="case-1.html" class="case-card">
+          <div class="case-image">
+            <img src="images/case-1.png" alt="Кейс 1">
+          </div>
+          <div class="case-info">
+            <h3>Решаем проблему обучения менеджеров в fintech-продукте</h3>
+            <p>Как сделать так, чтобы нового менеджера не нужно было учить перед началом работы.</p>
+          </div>
+        </a>
+        <a href="case-2.html" class="case-card">
+          <div class="case-image">
+            <img src="images/case-2.png" alt="Кейс 2">
+          </div>
+          <div class="case-info">
+            <h3>Как сэкономить, объединив surveillance и ERP-сервисы</h3>
+            <p>Кейс о том, как создавали единый продукт для управления коммерческими помещениями.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-section reveal">
+      <p class="eyebrow">Визуал и UI</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="images/shot-1.png" alt="" class="vert">
+          <img src="images/shot-2.png" alt="" class="vert">
+          <img src="images/shot-3.png" alt="" class="wide">
+          <img src="images/shot-4.png" alt="" class="vert">
+          <img src="images/shot-5.png" alt="" class="vert">
+          <img src="images/shot-6.png" alt="" class="wide">
+          <img src="images/shot-7.png" alt="" class="vert">
+          <img src="images/shot-8.png" alt="" class="wide">
+          <img src="images/shot-1.png" alt="" class="vert">
+          <img src="images/shot-2.png" alt="" class="vert">
+          <img src="images/shot-3.png" alt="" class="wide">
+          <img src="images/shot-4.png" alt="" class="vert">
+          <img src="images/shot-5.png" alt="" class="vert">
+          <img src="images/shot-6.png" alt="" class="wide">
+          <img src="images/shot-7.png" alt="" class="vert">
+          <img src="images/shot-8.png" alt="" class="wide">
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section reveal">
+      <p class="eyebrow">Опыт</p>
+      <h2>Где работал</h2>
+      <div class="list-item">
+        <span>2025 — 2026</span>
+        <h4>SW-Payments</h4>
+        <p>Подготовил к разработке MVP цифрового двойника офиса с интеграцией видеонаблюдения и AI-аналитики: исследования, интервью, опросы, прототипирование блоков и отдельных форм (закрыто ~75% задач для реализации MVP);</p>
+      </div>
+      <div class="list-item">
+        <span>2021 — 2025</span>
+        <h4>Сетевые Решения</h4>
+        <p>Спроектировал MVP для новой админки на основе React: UX-исследования, глубинные интервью, usability-тестирование, прототипирование и UI-дизайн (21% клиентов переведено на новый интерфейс).</p>
+      </div>
+      <div class="list-item">
+        <span>2021</span>
+        <h4>DIKIDI</h4>
+        <p>Провёл редизайн формы записи клиента на desktop-версии и приложения на iOS/Android (92% success rate).</p>
+      </div>
+      <div class="list-item">
+        <span>2020</span>
+        <h4>Livemaster</h4>
+        <p>Улучшил страницу Клубных карт для привлечения клиентов на платный тариф (~100 переходов клиентов с бесплатного тарифа на минимальный платный);</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">Навыки</p>
+      <h2>Что умею</h2>
+      <div class="skills-grid">
+        <div class="card skills-card skills-hard">
+          <h3>Hard skills</h3>
+          <div class="tags">
+            <span>Figma</span><span>Adobe Illustrator</span><span>Adobe Photoshop</span><span>FigJam</span><span>Miro</span><span>Jira</span><span>Confluence</span><span>Photopea</span><span>Vectary</span><span>ChatGPT</span><span>DeepSeek</span><span>Leonardo</span><span>Recraft</span><span>VS Code</span>
+          </div>
+        </div>
+        <div class="card skills-card skills-soft">
+          <h3>Soft skills</h3>
+          <div class="tags">
+            <span>Анализ аудитории</span><span>Продуктовое мышление</span><span>Метрики</span><span>Работа в команде</span><span>JTBD</span><span>CJM</span><span>Data-driven подход</span><span>Интервью с пользователями</span><span>Опросы</span><span>Usability-тестирование</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section reveal">
+      <p class="eyebrow">Обучение</p>
+      <h2>Где учился</h2>
+      <div class="list">
+        <div class="list-item"><span>2025</span><h4>Продуктовый дизайн</h4><p>helper.io</p></div>
+        <div class="list-item"><span>2023</span><h4>Основы HTML/CSS</h4><p>hexlet.io</p></div>
+        <div class="list-item"><span>2021</span><h4>UX-аналитика</h4><p>netology.ru</p></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <p class="eyebrow">О себе</p>
+      <h2>Чем живу</h2>
+      <ol class="about-list">
+        <li>Весь опыт состоит из работы над продуктами — с нуля или уже существующими.</li>
+        <li>Привык к командам с хорошей коммуникацией: чем сложнее задачи, тем проще нужен коллектив.</li>
+        <li>Преподаю танцы, люблю спонтанно дарить людям сладкое.</li>
+      </ol>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta reveal">
+      <h2>Интересно?</h2>
+      <p>Мне тоже. Всегда рад новым предложениям и интересным идеям. &#128521;</p>
+      <a href="https://t.me/sbradison" target="_blank" class="btn btn-light">Написать в Telegram →</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <p class="muted">Иван Миронов — продуктовый дизайнер</p>
+        </div>
+        <div>
+          <h5>Связаться</h5>
+          <a href="mailto:you@email.com">Email</a>
+          <a href="https://t.me/sbradison" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://www.linkedin.com/in/ia-mironov" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div>
+          <h5>Ещё</h5>
+          <a href="https://sbradison.yonote.ru/share/portfolio" target="_blank" rel="noopener">Yonote</a>
+          <a href="https://teletype.in/@sbradison" target="_blank" rel="noopener">Teletype</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Сделано в DeepSeek, допилено руками</p>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal при скролле
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Бургер
+    const burger = document.querySelector('.burger');
+    const navLinks = document.querySelector('.nav-links');
+
+    burger.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      burger.classList.toggle('open', isOpen);
+      burger.setAttribute('aria-expanded', isOpen);
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+  </script>
+</body>
+</html>
